@@ -2,7 +2,9 @@
 
 A PostgreSQL star-schema data warehouse for market data, with a Python ETL pipeline that loads it from the Financial Modeling Prep API and a Flask web application for loading and charting the data.
 
-The warehouse was built to feed machine-learning models for algorithmic trading research. The modelling work is described in the publications listed at the end of this README.
+The warehouse was built to feed machine-learning models for algorithmic trading research.
+
+**Scope.** This public repository contains the warehouse schema, the ETL pipeline and the web application, loaded with a small demo dataset. The full research system, including the multi-year historical data, the forecasting models and their evaluation, is kept in a private repository maintained with the research supervisor. The modelling work and results are described in the publications listed at the end of this README.
 
 ## Architecture
 
